@@ -1,0 +1,7 @@
+recorte,defasagem_meses,V_estimado,pseudo_r2_filtrado,pseudo_r2_suavizado
+Brasil,1,33784,0.250,0.221
+Sudeste,1,79775,0.276,0.258
+Sul,4,76413,0.308,0.251
+Centro-Oeste,1,51666,0.217,0.183
+Nordeste,1,1574,0.204,0.148
+Norte,1,201,0.177,0.133

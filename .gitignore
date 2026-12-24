@@ -1,0 +1,8 @@
+# Bases municipais e resultados intermediários ficam fora do repositório
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+# Séries agregadas reais: só versionar depois de decidir publicar
+data/series_mensais.csv
+rsconnect/
