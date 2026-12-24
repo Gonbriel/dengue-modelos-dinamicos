@@ -22,6 +22,8 @@ Projeto de iniciação científica (PIBIC/UFF, 2025–2026) no Departamento de E
 
 ## Painel interativo
 
+**Acesse online:** [Dengue e temperatura no Posit Connect Cloud](https://connect.posit.cloud/gonbriel/content/01a2aa10-b632-e047-0e3e-bc0ef60d15bb)
+
 O painel em Shiny (`app.R`) tem seis abas:
 
 | Aba | O que mostra |
