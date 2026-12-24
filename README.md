@@ -22,7 +22,7 @@ Projeto de iniciação científica (PIBIC/UFF, 2025–2026) no Departamento de E
 
 ## Painel interativo
 
-O painel em Shiny (`app/`) tem seis abas:
+O painel em Shiny (`app.R`) tem seis abas:
 
 | Aba | O que mostra |
 |---|---|
@@ -35,8 +35,10 @@ O painel em Shiny (`app/`) tem seis abas:
 
 ```r
 install.packages(c("shiny", "bslib", "plotly"))
-shiny::runApp("app")   # na raiz do repositório
+shiny::runApp()   # na raiz do repositório
 ```
+
+Para atualizar o `manifest.json` depois de mudar o painel: `rsconnect::writeManifest()`.
 
 Sem a base real, a aba *Explore o DLM* roda com dados **sintéticos** (`data/exemplo_sintetico.csv`) e avisa isso na tela. Veja [Dados](#dados) para usar as séries reais.
 
@@ -149,7 +151,8 @@ scripts/
   00_gerar_dados_exemplo.R        dados sintéticos para demonstração
   01_exportar_series_agregadas.R  base municipal -> séries de Brasil, regiões e UFs
   02_simulacao_local_level.R      validação do filtro e do suavizador por simulação
-app/app.R         painel Shiny
+app.R             painel Shiny
+manifest.json     pacotes do painel, para publicar no Posit Connect Cloud
 resultados/       tabelas do relatório final (CSV)
 figuras/          figuras do relatório final
 tests/            testes das funções (testthat)

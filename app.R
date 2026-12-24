@@ -2,7 +2,7 @@
 # Painel: Modelos Dinâmicos Bayesianos para a Dengue no Brasil
 # Gabriel Gonçalves (UFF) | orientação: Prof. Rafael Erbisti | PIBIC/UFF 2025–2026
 #
-# Rodar na raiz do repositório:  shiny::runApp("app")
+# Rodar na raiz do repositório:  shiny::runApp()
 # =============================================================================
 library(shiny)
 library(bslib)
